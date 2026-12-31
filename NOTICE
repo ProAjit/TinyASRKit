@@ -1,2 +1,6 @@
-TinyASRKit, Copyright (c) 2026 Ajit Satarkar (ProAjit)
-https://github.com/ProAjit/TinyASRKit - Apache License 2.0
+TinyASRKit
+Copyright (c) 2026 Ajit Satarkar (ProAjit)
+https://github.com/ProAjit/TinyASRKit
+
+This notice and the LICENSE file cover only the TinyASRKit wrapper code.
+Third-party components keep their own licences.
