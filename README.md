@@ -1,6 +1,6 @@
 # TinyASRKit
 
-On-device speech-to-text for iOS, as a Swift package built on [TinyASR](https://github.com/dkaraush/tinyasr).
+On-device speech-to-text for iOS, as a Swift package built on [TinyASR](https://huggingface.co/TelegramMessenger/TinyASR).
 The demo covers **English, Hindi and Marathi**. Audio is processed on the physical device only.
 
 ## Requirements
