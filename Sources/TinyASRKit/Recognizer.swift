@@ -1,6 +1,6 @@
 // Copyright (c) 2026 ProAjit
 // SPDX-License-Identifier: Apache-2.0
-//
+// Created by Ajit Satarkar on 31/12/26.
 // Unofficial Swift wrapper for TinyASR. TinyASR itself is licensed separately.
 
 import AVFoundation
