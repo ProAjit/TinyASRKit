@@ -10,12 +10,12 @@ The demo covers **English, Hindi and Marathi**. Audio is processed on the physic
 
 ## Setup
 1. Clone this repository.
-2. Run `bash build.sh`. It builds `TinyASR.xcframework` and unpacks the models (both are git-ignored).
-3. In your app: File > Add Package Dependencies > Add Local, choose this folder.
+2. Maintainers only: run `bash build.sh` to rebuild.
+3. In your app: File > Add Package Dependencies, paste https://github.com/ProAjit/TinyASRKit
 4. Add **Privacy - Microphone Usage Description** to the app's Info settings.
 5. Use `Example/ContentView.swift` as your screen.
 
-Because the built files are not committed, adding this repository by Git URL will not work.
+App developers can add this package by URL: https://github.com/ProAjit/TinyASRKit
 
 ## Usage
 ```swift

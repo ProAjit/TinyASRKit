@@ -1,0 +1,7 @@
+.tinyasr/
+.headers/
+.build/
+.swiftpm/
+.DS_Store
+TinyASR.xcframework/
+TinyASR.xcframework.zip
