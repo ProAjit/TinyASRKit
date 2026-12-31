@@ -14,7 +14,6 @@ private struct Event: Decodable {
     let tail: [Word]?
 }
 
-/// Wraps the TinyASR C API. All C calls run on one serial queue (objects are not thread-safe).
 public final class Recognizer: ObservableObject {
     public init() {}
     deinit { tinyasr_session_free(session); tinyasr_free(models) }
