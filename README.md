@@ -9,7 +9,7 @@ The demo covers **English, Hindi and Marathi**. Audio is processed on the physic
 
 ## Installation
 1. In Xcode: File > Add Package Dependencies.
-2. Paste `https://github.com/ProAjit/TinyASRKit` and choose version 1.0.1 or later.
+2. Paste `https://github.com/ProAjit/TinyASRKit` and choose version 1.0.3 or later.
 3. Add the `TinyASRKit` library to your app target.
 4. Add **Privacy - Microphone Usage Description** to the app's Info settings.
 5. Use `Example/ContentView.swift` as your screen.
