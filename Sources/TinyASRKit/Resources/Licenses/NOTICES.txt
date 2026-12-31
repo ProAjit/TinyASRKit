@@ -1,4 +1,7 @@
-Third-party components
+Third-party components and credits
+
+TinyASRKit, Copyright (c) 2026 Ajit Satarkar (ProAjit)
+https://github.com/ProAjit/TinyASRKit - Apache License 2.0
 
 TinyASR (library and speech models), Telegram / Dmytro Karaush
 https://github.com/dkaraush/tinyasr - Apache License 2.0 (TinyASR-LICENSE.txt), commit c2e03f2, unmodified.
