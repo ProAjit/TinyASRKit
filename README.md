@@ -1,7 +1,7 @@
 # TinyASRKit
 
 On-device speech-to-text for iOS, as a Swift package built on [TinyASR](https://github.com/dkaraush/tinyasr).
-The demo covers **English, Hindi and Marathi**. Audio is processed on the phone.
+The demo covers **English, Hindi and Marathi**. Audio is processed on the physical device only.
 
 ## Requirements
 - Mac with Xcode and [Rust](https://rustup.rs) (`rustup`)
