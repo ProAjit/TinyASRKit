@@ -1,0 +1,10 @@
+Third-party components
+
+TinyASR (library and speech models), Telegram / Dmytro Karaush
+https://github.com/dkaraush/tinyasr - Apache License 2.0 (TinyASR-LICENSE.txt), commit c2e03f2, unmodified.
+
+Silero VAD, Copyright (c) 2020-present Silero Team
+https://github.com/snakers4/silero-vad - MIT License (SileroVAD-LICENSE.txt)
+
+TinyASR models were trained primarily on YODAS v3 (ESPnet), CC BY 3.0
+https://huggingface.co/datasets/espnet/yodas3 - https://creativecommons.org/licenses/by/3.0/
